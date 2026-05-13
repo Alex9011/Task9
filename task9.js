@@ -3,7 +3,6 @@ const fs = require("fs");
 function log(level, fn, options) {
   options = options || {};
   var name = fn.name || "anonymous";
-
   function toStr(v) {
     try {
       return JSON.stringify(v);
