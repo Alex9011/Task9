@@ -120,8 +120,7 @@ runAsyncDemo();
 var logBroken = log("ERROR", brokenFunction);
 try {
   logBroken();
-} catch (e) {
-}
+} catch (e) {}
 
 var logJson = log("INFO", add, { json: true });
 logJson(5, 6);
